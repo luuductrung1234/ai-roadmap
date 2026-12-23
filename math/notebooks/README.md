@@ -4,10 +4,10 @@ Mỗi notebook ứng với buổi **Chủ nhật (Python, 4h)** của một tu�
 
 ## 1. Cài đặt (một lần)
 
-Dự án dùng [uv](https://docs.astral.sh/uv/) để quản lý Python, package và môi trường ảo. File cấu hình là `pyproject.toml` ở thư mục gốc `learn-ai/`.
+Dự án dùng [uv](https://docs.astral.sh/uv/) để quản lý Python, package và môi trường ảo. File cấu hình là `pyproject.toml` trong thư mục `math/` (thư mục cha của `notebooks/`).
 
 ```bash
-cd ~/Downloads/learn-ai
+cd ai-roadmap/math
 uv sync                 # tạo .venv (Python 3.12) và cài toàn bộ thư viện theo uv.lock
 ```
 
@@ -22,12 +22,12 @@ uv remove seaborn       # bớt
 
 ## 2. Mở notebook
 
-**Cách A — VS Code:** mở thư mục `learn-ai/`, mở file `.ipynb`, bấm **Select Kernel** → *Python Environments* → chọn `.venv (Python 3.12)`.
+**Cách A — VS Code:** mở thư mục `math/`, mở file `.ipynb`, bấm **Select Kernel** → *Python Environments* → chọn `.venv (Python 3.12)`.
 
 **Cách B — JupyterLab:**
 
 ```bash
-cd ~/Downloads/learn-ai
+cd ai-roadmap/math
 uv run jupyter lab notebooks/
 ```
 
@@ -73,4 +73,4 @@ uv run jupyter lab notebooks/
 
 - Hầu hết dữ liệu được sinh ngay trong notebook hoặc lấy từ `scikit-learn` (`load_digits`, `load_sample_image`), không cần tải về.
 - Tuần 22 tự tải `names.txt` vào `../data/`. Nếu không có mạng, notebook dùng danh sách tên mẫu.
-- Dữ liệu thêm (ví dụ SMS Spam cho Tuần 17) đặt vào `learn-ai/data/`. Thư mục này đã có trong `.gitignore`.
+- Dữ liệu thêm (ví dụ SMS Spam cho Tuần 17) đặt vào `math/data/`. Thư mục này đã có trong [.gitignore](../../.gitignore) ở gốc repo.
