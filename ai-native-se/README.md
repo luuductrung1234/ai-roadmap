@@ -73,7 +73,11 @@ Thiết kế không gian làm việc và bộ nhớ dùng chung để mọi AI A
     - [Claude Code in Action (Claude Academy)](https://anthropic.skilljar.com/claude-code-in-action)
     - [Introduction to agent skills (Claude Academy)](https://academy.claude.com/courses/introduction-to-agent-skills)
     - [The complete guide to building skils for Claude](https://resources.anthropic.com/hubfs/The-Complete-Guide-to-Building-Skill-for-Claude.pdf)
-  - Kho mẫu thực tế: [Anthropic Skills trên GitHub](https://github.com/anthropics/skills) và [Awesome Cursor Rules trên GitHub](https://github.com/PatrickJS/awesome-cursorrules)
+  - Kho mẫu thực tế:
+    - [Anthropic Skills trên GitHub](https://github.com/anthropics/skills)
+    - [mattpocock/skills](https://github.com/mattpocock/skills) - [references](https://www.aihero.dev/skills) - [short video](https://youtu.be/M6mYodf0dJM?si=Up9GSzctKCQuh9Jz) - [long video](https://www.aihero.dev/watch-me-ship-a-21-000-line-feature-with-mattpocock-skills~ez95n)
+    - [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills)
+    - [Awesome Cursor Rules trên GitHub](https://github.com/PatrickJS/awesome-cursorrules)
 
 ---
 
