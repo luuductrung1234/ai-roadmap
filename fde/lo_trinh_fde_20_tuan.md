@@ -132,6 +132,8 @@ Nếu còn thời gian, đọc lướt `week_13` (MLP backprop) để biết m�
 <a id="muc-3-2"></a>
 ### 3.2. Phần toán cho eval mà lộ trình Toán chưa dạy hoặc chưa gắn với eval
 
+> 📓 **Mới bắt đầu? Đọc notebook [eval_math_101.ipynb](notebooks/eval_math_101.ipynb) trước.** Mục này chỉ là bản tóm tắt. Notebook giải thích từng khái niệm bằng lời và ví dụ tính tay, sau đó mới tới code Python, mô phỏng và bài tập tự chấm. Bạn chỉ cần biết phân số và Python cơ bản.
+
 Lộ trình Toán được viết cho AI engineer. Vì vậy, các khái niệm dưới đây hoặc không có trong lộ trình (temperature, precision/recall, kappa, recall@k), hoặc có nhưng chưa được áp vào việc đánh giá LLM (Bayes, khoảng tin cậy, perplexity). FDE dùng chúng hằng ngày.
 
 **Temperature.** LLM sinh ra điểm số $z_i$ (logit) cho từng token. Xác suất chọn token $i$ là:
@@ -226,7 +228,7 @@ Bạn không cần bắt đầu từ Tuần 1. Hãy làm các bài kiểm tra d�
   * **Python cho dev backend:** `uv`, type hints, `async`/`await`, [Pydantic](https://docs.pydantic.dev) để có structured output.
   * **Gọi thẳng SDK:** gọi [Claude API](https://docs.claude.com) không qua OpenRouter. Đọc kỹ phần tool use và structured output.
 * **Lab (T7):** viết CLI nhận một văn bản và trả về JSON đúng schema Pydantic. Ghi lại số token và chi phí mỗi lần gọi.
-* **Toán:** log, softmax, temperature ([mục 3.2](#muc-3-2)), notebook [week_00](../math/notebooks/week_00_khoi_dong_log_broadcasting.ipynb). Thử chạy một prompt 20 lần ở $T=0$ và $T=1$ trên một model cho phép chỉnh temperature (ví dụ một model open-weight qua OpenRouter), rồi đếm số đáp án khác nhau.
+* **Toán:** log, softmax, temperature: Phần IV của [eval_math_101.ipynb](notebooks/eval_math_101.ipynb), notebook [week_00](../math/notebooks/week_00_khoi_dong_log_broadcasting.ipynb). Thử chạy một prompt 20 lần ở $T=0$ và $T=1$ trên một model cho phép chỉnh temperature (ví dụ một model open-weight qua OpenRouter), rồi đếm số đáp án khác nhau.
 * **KH:** viết 5 dòng mô tả vai trò FDE bằng lời của bạn, dựa trên bài "FDE là gì" ở W1D1.
 * **Sản phẩm tuần:** CLI structured output kèm báo cáo chi phí.
 * **Giờ:** AI 7 · KTPM 5 · KH 1 · Toán 5
@@ -269,7 +271,7 @@ Bạn không cần bắt đầu từ Tuần 1. Hãy làm các bài kiểm tra d�
   * [Your AI Product Needs Evals](https://hamel.dev/blog/posts/evals/) và [A Field Guide to Rapidly Improving AI Products](https://hamel.dev/blog/posts/field-guide/) của Hamel Husain.
   * **Viết hướng dẫn gán nhãn** cho chuyên gia nghiệp vụ (SME): thế nào là đúng, sai, hay mơ hồ.
 * **Lab:** xây golden set 100 mẫu. Tự gán nhãn, rồi nhờ một người khác gán lại 30 mẫu và tính kappa.
-* **Toán:** Bayes và tỉ lệ nền ([20 tuần · Tuần 17][m-gd5], notebook [week_17](../math/notebooks/week_17_naive_bayes_monty_hall.ipynb)), cùng confusion matrix ([mục 3.2](#muc-3-2)).
+* **Toán:** làm Phần I–II của [eval_math_101.ipynb](notebooks/eval_math_101.ipynb) (precision/recall, Bayes, kappa). Học sâu hơn: Bayes và tỉ lệ nền ([20 tuần · Tuần 17][m-gd5], notebook [week_17](../math/notebooks/week_17_naive_bayes_monty_hall.ipynb)).
 * **Sản phẩm tuần:** golden set, hướng dẫn gán nhãn, báo cáo eval đầu tiên.
 * **Giờ:** AI 7 · KTPM 2 · KH 2 · Toán 7
 
@@ -285,7 +287,7 @@ Bạn không cần bắt đầu từ Tuần 1. Hãy làm các bài kiểm tra d�
   * Hoặc điểm ước lượng tụt quá một ngưỡng bạn tự chọn, ví dụ 5 điểm.
 
   Đừng đặt điều kiện fail theo cận dưới, ví dụ "cận dưới < −2 điểm". Với golden set 100 mẫu, khoảng tin cậy rộng khoảng ±6 điểm, nên điều kiện đó sẽ chặn cả những thay đổi tốt ngang bản cũ ([mục 3.2](#muc-3-2)).
-* **Toán:** CLT và khoảng tin cậy ([20 tuần · Tuần 18][m-gd5], notebook [week_18](../math/notebooks/week_18_distributions_lln_clt.ipynb)), A/B test và bootstrap ([20 tuần · Tuần 20][m-gd5], notebook [week_21](../math/notebooks/week_21_ab_test_bootstrap_sampling.ipynb)).
+* **Toán:** làm Phần III của [eval_math_101.ipynb](notebooks/eval_math_101.ipynb) (sai số chuẩn, khoảng tin cậy, quy tắc số 3, bootstrap, so sánh ghép cặp). Học sâu hơn: CLT và khoảng tin cậy ([20 tuần · Tuần 18][m-gd5], notebook [week_18](../math/notebooks/week_18_distributions_lln_clt.ipynb)), A/B test và bootstrap ([20 tuần · Tuần 20][m-gd5], notebook [week_21](../math/notebooks/week_21_ab_test_bootstrap_sampling.ipynb)).
 * **Sản phẩm tuần:** cổng eval trong CI để chặn hồi quy.
 * **Giờ:** AI 6 · KTPM 5 · Toán 7
 
