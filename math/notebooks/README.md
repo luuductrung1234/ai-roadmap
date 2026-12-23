@@ -1,6 +1,6 @@
 # Notebook thực hành — Lộ trình 24 tuần Toán nền tảng cho AI
 
-Mỗi notebook ứng với buổi **Chủ nhật (Python, 4h)** của một tuần trong [lộ trình](../lo_trinh_toan_ai_24_tuan.md).
+Mỗi notebook ứng với buổi **Chủ nhật (Python, 4h)** của một tuần trong [lộ trình](../README.md).
 
 ## 1. Cài đặt (một lần)
 

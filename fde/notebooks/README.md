@@ -1,6 +1,6 @@
 # Notebook thực hành — Lộ trình 20 tuần Forward Deployed Engineer
 
-Các notebook đi kèm [lộ trình FDE](../lo_trinh_fde_20_tuan.md).
+Các notebook đi kèm [lộ trình FDE](../README.md).
 
 ## 1. Cài đặt (một lần)
 
