@@ -306,7 +306,7 @@ Thay vì tương tác ngẫu hứng qua khung chat, kỹ sư AI-Native thiết k
 | **Lớp 3: Công cụ & Kỹ năng (Tools & Skills)**            | `.agents/skills/*/SKILL.md`, cấu hình `mcp.json`                 | Trang bị "tay chân" cho Agent: quy trình chuẩn hóa theo tác vụ và kết nối trực tiếp tới Database, Browser, Sentry hoặc GitHub.  |
 | **Lớp 4: Vòng lặp Xác minh (Verification & Guardrails)** | `hooks/` (Pre/Post-tool hooks), Linter, Type-checker, Test suite | Hệ thống "phanh tự động": ép Agent chạy kiểm tra ngay sau mỗi lần sửa code và tự sửa lỗi nếu chưa đạt chuẩn.                    |
 
-### 2. Vòng lặp thực thi khép kín (The Harness Loop)
+#### 2. Vòng lặp thực thi khép kín (The Harness Loop)
 
 Khi đã có một bộ Harness hoàn chỉnh, quy trình làm việc của AI Coding Agent sẽ diễn ra theo một vòng lặp khép kín tự chủ mà không cần con người phải giám sát từng dòng code:
 
